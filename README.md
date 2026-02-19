@@ -1,2 +1,1 @@
-# sleep-data-visualizer-site
-Deployed static site for sleep-data-visualizer repo
+[https://poisonpigeon.github.io/sleep-data-visualizer-site/](https://poisonpigeon.github.io/sleep-data-visualizer-site/)
